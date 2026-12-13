@@ -1,0 +1,18 @@
+---
+id: REPO-001
+type: repository
+name: TheoU_7.5_BaM_weekB
+purpose: The README introduction mentions Terraform.
+repository_type:
+  - document collection
+languages_by_file_extension:
+  Markdown: 1
+source_commit: 87a300b49bb76b0fe694b17aa707db61cf7bc96f
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

@@ -1,0 +1,7 @@
+---
+tracked_regular_files: 5
+sampled_file_count: 1
+directories:
+  - id: DIR-001
+    repo_relative_path: assets
+    tracked_entries: 2
